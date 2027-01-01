@@ -2,8 +2,6 @@
 
 **著者：** Masaki Honda （テクニカルコンサルタント）
 **初版公開：** 2027/01/01  
-AI Coding Fixability Framework: Fixability × Semantic Transparency = Stable AI-Assisted Coding
-https://mas-sdb.github.io/ai-coding-fixability/ja/
 
 
 「AI を前提に業務プロセスも再構築する」という話をよく見かけるようになりました。
